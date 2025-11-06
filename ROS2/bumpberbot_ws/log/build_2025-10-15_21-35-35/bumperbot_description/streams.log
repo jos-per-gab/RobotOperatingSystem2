@@ -1,0 +1,29 @@
+[0.178s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[1.983s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[2.004s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description
+[2.092s] -- Install configuration: ""
+[2.093s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes
+[2.095s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_front_link.STL
+[2.096s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_rear_link.STL
+[2.098s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_left_link.STL
+[2.099s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/base_link.STL
+[2.100s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_right_link.STL
+[2.102s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/imu_link.STL
+[2.103s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/urdf
+[2.111s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot.urdf.xacro
+[2.136s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description
+[2.138s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description
+[2.139s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh
+[2.141s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv
+[2.142s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh
+[2.144s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv
+[2.145s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash
+[2.146s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh
+[2.148s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh
+[2.148s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv
+[2.149s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv
+[2.155s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description
+[2.157s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake
+[2.161s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake
+[2.165s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml
+[2.432s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description

@@ -1,0 +1,252 @@
+[2.493s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[2.494s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffb95f9750>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb97b26e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb97b26e0>>, mixin_verb=('build',))
+[5.520s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[5.521s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[5.522s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[5.523s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[5.523s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[5.524s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[5.525s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/josper/ROS2/bumpberbot_ws'
+[5.526s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[5.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[5.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[5.529s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[5.530s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[5.530s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[5.531s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[5.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[5.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[5.691s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[5.691s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[5.692s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[5.693s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[5.694s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[5.696s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[5.697s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[5.697s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[5.699s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[5.700s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[5.701s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[5.703s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[5.704s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[5.704s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[5.706s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[5.707s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[5.708s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[5.709s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[5.709s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[5.710s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[5.711s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[5.711s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[5.712s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[5.713s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[5.714s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[5.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[5.715s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[5.716s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[5.718s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extensions ['ignore', 'ignore_ament_install']
+[5.719s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extension 'ignore'
+[5.720s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extension 'ignore_ament_install'
+[5.721s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extensions ['colcon_pkg']
+[5.721s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extension 'colcon_pkg'
+[5.722s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extensions ['colcon_meta']
+[5.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extension 'colcon_meta'
+[5.723s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extensions ['ros']
+[5.724s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_cpp_examples) by extension 'ros'
+[5.751s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bumperbot_cpp_examples' with type 'ros.ament_cmake' and name 'bumperbot_cpp_examples'
+[5.753s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extensions ['ignore', 'ignore_ament_install']
+[5.754s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extension 'ignore'
+[5.755s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extension 'ignore_ament_install'
+[5.756s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extensions ['colcon_pkg']
+[5.757s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extension 'colcon_pkg'
+[5.757s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extensions ['colcon_meta']
+[5.758s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extension 'colcon_meta'
+[5.759s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extensions ['ros']
+[5.759s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_description) by extension 'ros'
+[5.768s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bumperbot_description' with type 'ros.ament_cmake' and name 'bumperbot_description'
+[5.770s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extensions ['ignore', 'ignore_ament_install']
+[5.771s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extension 'ignore'
+[5.772s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extension 'ignore_ament_install'
+[5.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extensions ['colcon_pkg']
+[5.773s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extension 'colcon_pkg'
+[5.774s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extensions ['colcon_meta']
+[5.775s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extension 'colcon_meta'
+[5.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extensions ['ros']
+[5.776s] Level 1:colcon.colcon_core.package_identification:_identify(src/bumperbot_py_examples) by extension 'ros'
+[5.781s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bumperbot_py_examples' with type 'ros.ament_python' and name 'bumperbot_py_examples'
+[5.782s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[5.783s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[5.783s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[5.784s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[5.784s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[6.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[6.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[6.159s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/josper/ROS2/bumpberbot_ws/install
+[6.170s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 276 installed packages in /opt/ros/humble
+[6.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[6.502s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_args' from command line to 'None'
+[6.503s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_target' from command line to 'None'
+[6.503s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.503s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_clean_cache' from command line to 'False'
+[6.503s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_clean_first' from command line to 'False'
+[6.504s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'cmake_force_configure' from command line to 'False'
+[6.504s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'ament_cmake_args' from command line to 'None'
+[6.504s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'catkin_cmake_args' from command line to 'None'
+[6.504s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_cpp_examples' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.504s] DEBUG:colcon.colcon_core.verb:Building package 'bumperbot_cpp_examples' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples', 'merge_install': False, 'path': '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_cpp_examples', 'symlink_install': False, 'test_result_base': None}
+[6.507s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_args' from command line to 'None'
+[6.508s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_target' from command line to 'None'
+[6.508s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.509s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[6.509s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[6.509s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[6.510s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[6.510s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[6.510s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.510s] DEBUG:colcon.colcon_core.verb:Building package 'bumperbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description', 'merge_install': False, 'path': '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_description', 'symlink_install': False, 'test_result_base': None}
+[6.512s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_args' from command line to 'None'
+[6.513s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_target' from command line to 'None'
+[6.514s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.514s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_clean_cache' from command line to 'False'
+[6.515s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_clean_first' from command line to 'False'
+[6.515s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'cmake_force_configure' from command line to 'False'
+[6.516s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'ament_cmake_args' from command line to 'None'
+[6.517s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'catkin_cmake_args' from command line to 'None'
+[6.517s] Level 5:colcon.colcon_core.verb:set package 'bumperbot_py_examples' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.517s] DEBUG:colcon.colcon_core.verb:Building package 'bumperbot_py_examples' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples', 'merge_install': False, 'path': '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples', 'symlink_install': False, 'test_result_base': None}
+[6.518s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[6.524s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[6.525s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_cpp_examples' with build type 'ament_cmake'
+[6.527s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_cpp_examples'
+[6.587s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[6.590s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.590s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.635s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_description' with build type 'ament_cmake'
+[6.637s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_description'
+[6.640s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.643s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.669s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples' with build type 'ament_python'
+[6.671s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_py_examples', 'ament_prefix_path')
+[6.673s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/ament_prefix_path.ps1'
+[6.684s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/ament_prefix_path.dsv'
+[6.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/ament_prefix_path.sh'
+[6.707s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.708s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.752s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[6.816s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[8.508s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples'
+[8.510s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.511s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.550s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[8.617s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples
+[8.622s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[8.643s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description
+[8.758s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_cpp_examples)
+[8.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples
+[8.867s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples' for CMake module files
+[8.874s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples' for CMake config files
+[8.877s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_cpp_examples', 'cmake_prefix_path')
+[8.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.ps1'
+[8.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.dsv'
+[8.893s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.sh'
+[8.901s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/bin'
+[8.902s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/lib/pkgconfig/bumperbot_cpp_examples.pc'
+[8.904s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/lib/python3.10/site-packages'
+[8.906s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/bin'
+[8.909s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.ps1'
+[8.918s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv'
+[8.931s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.sh'
+[8.945s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.bash'
+[8.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.zsh'
+[8.972s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/colcon-core/packages/bumperbot_cpp_examples)
+[8.979s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_cpp_examples)
+[8.981s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples' for CMake module files
+[8.985s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples' for CMake config files
+[8.988s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_cpp_examples', 'cmake_prefix_path')
+[8.989s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.ps1'
+[8.993s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.dsv'
+[8.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/hook/cmake_prefix_path.sh'
+[9.003s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/bin'
+[9.004s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/lib/pkgconfig/bumperbot_cpp_examples.pc'
+[9.006s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/lib/python3.10/site-packages'
+[9.008s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/bin'
+[9.011s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.ps1'
+[9.015s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv'
+[9.021s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.sh'
+[9.027s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.bash'
+[9.032s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.zsh'
+[9.038s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/colcon-core/packages/bumperbot_cpp_examples)
+[9.046s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_description)
+[9.048s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description' for CMake module files
+[9.055s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description' for CMake config files
+[9.061s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_description', 'cmake_prefix_path')
+[9.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.ps1'
+[9.070s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description
+[9.071s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.dsv'
+[9.079s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.sh'
+[9.086s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/bin'
+[9.087s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/lib/pkgconfig/bumperbot_description.pc'
+[9.089s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/lib/python3.10/site-packages'
+[9.091s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/bin'
+[9.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.ps1'
+[9.097s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv'
+[9.102s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.sh'
+[9.106s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.bash'
+[9.111s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.zsh'
+[9.115s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/colcon-core/packages/bumperbot_description)
+[9.120s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_description)
+[9.122s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description' for CMake module files
+[9.126s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description' for CMake config files
+[9.130s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_description', 'cmake_prefix_path')
+[9.132s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.ps1'
+[9.135s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.dsv'
+[9.139s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/hook/cmake_prefix_path.sh'
+[9.144s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/bin'
+[9.145s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/lib/pkgconfig/bumperbot_description.pc'
+[9.147s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/lib/python3.10/site-packages'
+[9.149s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/bin'
+[9.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.ps1'
+[9.157s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv'
+[9.164s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.sh'
+[9.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.bash'
+[9.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.zsh'
+[9.214s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/colcon-core/packages/bumperbot_description)
+[12.793s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
+[15.257s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples' for CMake module files
+[15.260s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples' for CMake config files
+[15.264s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib'
+[15.267s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/bin'
+[15.269s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/pkgconfig/bumperbot_py_examples.pc'
+[15.271s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages'
+[15.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('bumperbot_py_examples', 'pythonpath')
+[15.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/pythonpath.ps1'
+[15.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples' returned '0': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
+[15.277s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/pythonpath.dsv'
+[15.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/hook/pythonpath.sh'
+[15.286s] Level 1:colcon.colcon_core.environment:checking '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/bin'
+[15.286s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bumperbot_py_examples)
+[15.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/package.ps1'
+[15.292s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/package.dsv'
+[15.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/package.sh'
+[15.301s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/package.bash'
+[15.306s] INFO:colcon.colcon_core.shell:Creating package script '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples/package.zsh'
+[15.310s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/colcon-core/packages/bumperbot_py_examples)
+[15.318s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.320s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.320s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.320s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.413s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.413s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.414s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.421s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[15.422s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.423s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/josper/ROS2/bumpberbot_ws/install/local_setup.ps1'
+[15.438s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/josper/ROS2/bumpberbot_ws/install/_local_setup_util_ps1.py'
+[15.451s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/josper/ROS2/bumpberbot_ws/install/setup.ps1'
+[15.459s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/josper/ROS2/bumpberbot_ws/install/local_setup.sh'
+[15.468s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/josper/ROS2/bumpberbot_ws/install/_local_setup_util_sh.py'
+[15.472s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/josper/ROS2/bumpberbot_ws/install/setup.sh'
+[15.483s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/josper/ROS2/bumpberbot_ws/install/local_setup.bash'
+[15.488s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/josper/ROS2/bumpberbot_ws/install/setup.bash'
+[15.498s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/josper/ROS2/bumpberbot_ws/install/local_setup.zsh'
+[15.507s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/josper/ROS2/bumpberbot_ws/install/setup.zsh'

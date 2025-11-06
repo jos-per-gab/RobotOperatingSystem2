@@ -1,0 +1,20 @@
+[0.222s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[2.019s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples -- -j4 -l4
+[2.086s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples
+[2.145s] -- Install configuration: ""
+[2.149s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_examples
+[2.164s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_examples
+[2.166s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.sh
+[2.168s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.dsv
+[2.170s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.sh
+[2.171s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.dsv
+[2.173s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.bash
+[2.175s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.sh
+[2.186s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.zsh
+[2.193s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.dsv
+[2.196s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv
+[2.212s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/packages/bumperbot_cpp_examples
+[2.213s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig.cmake
+[2.215s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig-version.cmake
+[2.217s] -- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.xml
+[2.240s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples

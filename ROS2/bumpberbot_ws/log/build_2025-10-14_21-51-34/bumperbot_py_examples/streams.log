@@ -1,0 +1,22 @@
+[3.684s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
+[4.685s] running egg_info
+[4.687s] writing ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/PKG-INFO
+[4.689s] writing dependency_links to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/dependency_links.txt
+[4.690s] writing entry points to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/entry_points.txt
+[4.691s] writing requirements to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/requires.txt
+[4.691s] writing top-level names to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/top_level.txt
+[4.699s] reading manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[4.721s] writing manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[4.722s] running build
+[4.723s] running build_py
+[4.726s] running install
+[4.728s] running install_lib
+[4.734s] running install_data
+[4.735s] running install_egg_info
+[4.741s] removing '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info' (and everything under it)
+[4.743s] Copying ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info
+[4.752s] running install_scripts
+[4.829s] Installing simple_publisher script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[4.830s] Installing simple_subscriber script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[4.832s] writing list of installed files to '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log'
+[4.964s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples' returned '0': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data

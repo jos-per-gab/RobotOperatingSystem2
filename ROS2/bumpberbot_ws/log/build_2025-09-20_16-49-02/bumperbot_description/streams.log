@@ -1,0 +1,42 @@
+[0.084s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake /home/josper/ROS2/bumpberbot_ws/src/bumperbot_description -DCMAKE_INSTALL_PREFIX=/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description
+[1.321s] -- The C compiler identification is GNU 11.4.0
+[2.102s] -- The CXX compiler identification is GNU 11.4.0
+[2.187s] -- Detecting C compiler ABI info
+[2.526s] -- Detecting C compiler ABI info - done
+[2.551s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.554s] -- Detecting C compile features
+[2.558s] -- Detecting C compile features - done
+[2.588s] -- Detecting CXX compiler ABI info
+[2.985s] -- Detecting CXX compiler ABI info - done
+[3.012s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.014s] -- Detecting CXX compile features
+[3.015s] -- Detecting CXX compile features - done
+[3.048s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.817s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.472s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.016s] -- Added test 'lint_cmake' to check CMake code style
+[5.026s] -- Added test 'xmllint' to check XML markup files
+[5.035s] -- Configuring done
+[5.054s] -- Generating done
+[5.062s] -- Build files have been written to: /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description
+[5.075s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake /home/josper/ROS2/bumpberbot_ws/src/bumperbot_description -DCMAKE_INSTALL_PREFIX=/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description
+[5.082s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[5.212s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --build /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description -- -j4 -l4
+[5.222s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description
+[5.245s] -- Install configuration: ""
+[5.246s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description
+[5.248s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description
+[5.250s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh
+[5.251s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv
+[5.252s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh
+[5.254s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv
+[5.255s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash
+[5.256s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh
+[5.257s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh
+[5.258s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv
+[5.259s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv
+[5.261s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description
+[5.262s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake
+[5.263s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake
+[5.265s] -- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml
+[5.272s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble /usr/bin/cmake --install /home/josper/ROS2/bumpberbot_ws/build/bumperbot_description

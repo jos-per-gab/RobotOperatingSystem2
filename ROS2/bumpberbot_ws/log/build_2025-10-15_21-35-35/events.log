@@ -1,0 +1,178 @@
+[0.000000] (-) TimerEvent: {}
+[0.003308] (bumperbot_cpp_examples) JobQueued: {'identifier': 'bumperbot_cpp_examples', 'dependencies': OrderedDict()}
+[0.004370] (bumperbot_description) JobQueued: {'identifier': 'bumperbot_description', 'dependencies': OrderedDict()}
+[0.004970] (bumperbot_py_examples) JobQueued: {'identifier': 'bumperbot_py_examples', 'dependencies': OrderedDict()}
+[0.005919] (bumperbot_cpp_examples) JobStarted: {'identifier': 'bumperbot_cpp_examples'}
+[0.100114] (-) TimerEvent: {}
+[0.111929] (bumperbot_description) JobStarted: {'identifier': 'bumperbot_description'}
+[0.145939] (bumperbot_py_examples) JobStarted: {'identifier': 'bumperbot_py_examples'}
+[0.200665] (-) TimerEvent: {}
+[0.214779] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'cmake'}
+[0.221490] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'build'}
+[0.225025] (bumperbot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples', '--', '-j4', '-l4'], 'cwd': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'josper'), ('SSH_CLIENT', '192.168.1.75 62979 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/josper'), ('OLDPWD', '/home/josper'), ('SSH_TTY', '/dev/pts/5'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'josper'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.1.75 62979 192.168.1.17 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble')]), 'shell': False}
+[0.255373] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'cmake'}
+[0.279864] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'build'}
+[0.281633] (bumperbot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description', '--', '-j4', '-l4'], 'cwd': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'josper'), ('SSH_CLIENT', '192.168.1.75 62979 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/josper'), ('OLDPWD', '/home/josper'), ('SSH_TTY', '/dev/pts/5'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'josper'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.1.75 62979 192.168.1.17 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble')]), 'shell': False}
+[0.300848] (-) TimerEvent: {}
+[0.402199] (-) TimerEvent: {}
+[0.504308] (-) TimerEvent: {}
+[0.605632] (-) TimerEvent: {}
+[0.707827] (-) TimerEvent: {}
+[0.808849] (-) TimerEvent: {}
+[0.909894] (-) TimerEvent: {}
+[1.010883] (-) TimerEvent: {}
+[1.112118] (-) TimerEvent: {}
+[1.212982] (-) TimerEvent: {}
+[1.313892] (-) TimerEvent: {}
+[1.415114] (-) TimerEvent: {}
+[1.516604] (-) TimerEvent: {}
+[1.617794] (-) TimerEvent: {}
+[1.719096] (-) TimerEvent: {}
+[1.821130] (-) TimerEvent: {}
+[1.922390] (-) TimerEvent: {}
+[2.022145] (bumperbot_cpp_examples) CommandEnded: {'returncode': 0}
+[2.026597] (-) TimerEvent: {}
+[2.035071] (bumperbot_cpp_examples) JobProgress: {'identifier': 'bumperbot_cpp_examples', 'progress': 'install'}
+[2.089466] (bumperbot_cpp_examples) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples'], 'cwd': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'josper'), ('SSH_CLIENT', '192.168.1.75 62979 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/josper'), ('OLDPWD', '/home/josper'), ('SSH_TTY', '/dev/pts/5'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'josper'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_cpp_examples'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.1.75 62979 192.168.1.17 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble')]), 'shell': False}
+[2.094683] (bumperbot_description) CommandEnded: {'returncode': 0}
+[2.104526] (bumperbot_description) JobProgress: {'identifier': 'bumperbot_description', 'progress': 'install'}
+[2.113403] (bumperbot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description'], 'cwd': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'josper'), ('SSH_CLIENT', '192.168.1.75 62979 22'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/josper'), ('OLDPWD', '/home/josper'), ('SSH_TTY', '/dev/pts/5'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLCON_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'josper'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm'), ('XDG_SESSION_ID', '6'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', 'localhost:10.0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_description'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.1.75 62979 192.168.1.17 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/opt/ros/humble')]), 'shell': False}
+[2.128279] (-) TimerEvent: {}
+[2.147593] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.153601] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/package_run_dependencies/bumperbot_cpp_examples\n'}
+[2.168728] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/parent_prefix_path/bumperbot_cpp_examples\n'}
+[2.171079] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.sh\n'}
+[2.172565] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/ament_prefix_path.dsv\n'}
+[2.174468] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.sh\n'}
+[2.176138] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/environment/path.dsv\n'}
+[2.177877] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.bash\n'}
+[2.179377] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.sh\n'}
+[2.181451] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.zsh\n'}
+[2.192930] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/local_setup.dsv\n'}
+[2.199889] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.dsv\n'}
+[2.202917] (bumperbot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.206042] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes\n'}
+[2.207456] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_front_link.STL\n'}
+[2.208863] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/caster_rear_link.STL\n'}
+[2.210246] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_left_link.STL\n'}
+[2.211523] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/base_link.STL\n'}
+[2.212651] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/wheel_right_link.STL\n'}
+[2.214124] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/meshes/imu_link.STL\n'}
+[2.215528] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/urdf\n'}
+[2.217489] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/ament_index/resource_index/packages/bumperbot_cpp_examples\n'}
+[2.218718] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig.cmake\n'}
+[2.220013] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/cmake/bumperbot_cpp_examplesConfig-version.cmake\n'}
+[2.221705] (bumperbot_cpp_examples) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples/share/bumperbot_cpp_examples/package.xml\n'}
+[2.223274] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/urdf/bumperbot.urdf.xacro\n'}
+[2.235198] (bumperbot_cpp_examples) CommandEnded: {'returncode': 0}
+[2.247041] (-) TimerEvent: {}
+[2.248104] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/package_run_dependencies/bumperbot_description\n'}
+[2.250108] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/parent_prefix_path/bumperbot_description\n'}
+[2.251940] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.sh\n'}
+[2.253543] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/ament_prefix_path.dsv\n'}
+[2.254866] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.sh\n'}
+[2.256137] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/environment/path.dsv\n'}
+[2.257535] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.bash\n'}
+[2.259058] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.sh\n'}
+[2.260328] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.zsh\n'}
+[2.261635] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/local_setup.dsv\n'}
+[2.262165] (bumperbot_description) StdoutLine: {'line': b'-- Installing: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.dsv\n'}
+[2.266665] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/ament_index/resource_index/packages/bumperbot_description\n'}
+[2.268741] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig.cmake\n'}
+[2.271352] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/cmake/bumperbot_descriptionConfig-version.cmake\n'}
+[2.275427] (bumperbot_description) StdoutLine: {'line': b'-- Up-to-date: /home/josper/ROS2/bumpberbot_ws/install/bumperbot_description/share/bumperbot_description/package.xml\n'}
+[2.347278] (-) TimerEvent: {}
+[2.448956] (-) TimerEvent: {}
+[2.515860] (bumperbot_cpp_examples) JobEnded: {'identifier': 'bumperbot_cpp_examples', 'rc': 0}
+[2.544043] (bumperbot_description) CommandEnded: {'returncode': 0}
+[2.549752] (-) TimerEvent: {}
+[2.650974] (-) TimerEvent: {}
+[2.692429] (bumperbot_description) JobEnded: {'identifier': 'bumperbot_description', 'rc': 0}
+[2.751336] (-) TimerEvent: {}
+[2.856068] (-) TimerEvent: {}
+[2.960215] (-) TimerEvent: {}
+[3.061180] (-) TimerEvent: {}
+[3.162279] (-) TimerEvent: {}
+[3.263331] (-) TimerEvent: {}
+[3.364459] (-) TimerEvent: {}
+[3.465677] (-) TimerEvent: {}
+[3.566928] (-) TimerEvent: {}
+[3.668097] (-) TimerEvent: {}
+[3.769369] (-) TimerEvent: {}
+[3.870712] (-) TimerEvent: {}
+[3.971908] (-) TimerEvent: {}
+[4.073141] (-) TimerEvent: {}
+[4.174392] (-) TimerEvent: {}
+[4.275543] (-) TimerEvent: {}
+[4.376838] (-) TimerEvent: {}
+[4.478183] (-) TimerEvent: {}
+[4.579413] (-) TimerEvent: {}
+[4.680655] (-) TimerEvent: {}
+[4.781915] (-) TimerEvent: {}
+[4.883133] (-) TimerEvent: {}
+[4.984392] (-) TimerEvent: {}
+[5.085622] (-) TimerEvent: {}
+[5.186893] (-) TimerEvent: {}
+[5.288047] (-) TimerEvent: {}
+[5.389177] (-) TimerEvent: {}
+[5.490451] (-) TimerEvent: {}
+[5.591571] (-) TimerEvent: {}
+[5.692735] (-) TimerEvent: {}
+[5.793871] (-) TimerEvent: {}
+[5.894992] (-) TimerEvent: {}
+[5.996108] (-) TimerEvent: {}
+[6.097415] (-) TimerEvent: {}
+[6.199065] (-) TimerEvent: {}
+[6.253059] (bumperbot_py_examples) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/bumperbot_py_examples', 'build', '--build-base', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build', 'install', '--record', '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'josper', 'SSH_CLIENT': '192.168.1.75 62979 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/josper', 'OLDPWD': '/home/josper', 'SSH_TTY': '/dev/pts/5', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/josper/ROS2/bumpberbot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'josper', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '6', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:10.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples', 'LC_ALL': 'C.UTF-8', 'SSH_CONNECTION': '192.168.1.75 62979 192.168.1.17 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_description:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_cpp_examples'}, 'shell': False}
+[6.299350] (-) TimerEvent: {}
+[6.400641] (-) TimerEvent: {}
+[6.501895] (-) TimerEvent: {}
+[6.603091] (-) TimerEvent: {}
+[6.704420] (-) TimerEvent: {}
+[6.805560] (-) TimerEvent: {}
+[6.906883] (-) TimerEvent: {}
+[7.008131] (-) TimerEvent: {}
+[7.109477] (-) TimerEvent: {}
+[7.210709] (-) TimerEvent: {}
+[7.311869] (-) TimerEvent: {}
+[7.413433] (-) TimerEvent: {}
+[7.514675] (-) TimerEvent: {}
+[7.615995] (-) TimerEvent: {}
+[7.717552] (-) TimerEvent: {}
+[7.819577] (-) TimerEvent: {}
+[7.920820] (-) TimerEvent: {}
+[8.022083] (-) TimerEvent: {}
+[8.123656] (-) TimerEvent: {}
+[8.225091] (-) TimerEvent: {}
+[8.325880] (-) TimerEvent: {}
+[8.370587] (bumperbot_py_examples) StdoutLine: {'line': b'running egg_info\n'}
+[8.374538] (bumperbot_py_examples) StdoutLine: {'line': b'writing ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/PKG-INFO\n'}
+[8.377578] (bumperbot_py_examples) StdoutLine: {'line': b'writing dependency_links to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/dependency_links.txt\n'}
+[8.379189] (bumperbot_py_examples) StdoutLine: {'line': b'writing entry points to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/entry_points.txt\n'}
+[8.380792] (bumperbot_py_examples) StdoutLine: {'line': b'writing requirements to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/requires.txt\n'}
+[8.381878] (bumperbot_py_examples) StdoutLine: {'line': b'writing top-level names to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/top_level.txt\n'}
+[8.394367] (bumperbot_py_examples) StdoutLine: {'line': b"reading manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'\n"}
+[8.399764] (bumperbot_py_examples) StdoutLine: {'line': b"writing manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'\n"}
+[8.400814] (bumperbot_py_examples) StdoutLine: {'line': b'running build\n'}
+[8.401484] (bumperbot_py_examples) StdoutLine: {'line': b'running build_py\n'}
+[8.404162] (bumperbot_py_examples) StdoutLine: {'line': b'copying bumperbot_py_examples/simple_parameter.py -> /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples\n'}
+[8.406422] (bumperbot_py_examples) StdoutLine: {'line': b'running install\n'}
+[8.407775] (bumperbot_py_examples) StdoutLine: {'line': b'running install_lib\n'}
+[8.413991] (bumperbot_py_examples) StdoutLine: {'line': b'copying /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_parameter.py -> /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples\n'}
+[8.418292] (bumperbot_py_examples) StdoutLine: {'line': b'byte-compiling /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples/simple_parameter.py to simple_parameter.cpython-310.pyc\n'}
+[8.420648] (bumperbot_py_examples) StdoutLine: {'line': b'running install_data\n'}
+[8.422845] (bumperbot_py_examples) StdoutLine: {'line': b'copying package.xml -> /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples\n'}
+[8.423806] (bumperbot_py_examples) StdoutLine: {'line': b'running install_egg_info\n'}
+[8.426038] (-) TimerEvent: {}
+[8.432049] (bumperbot_py_examples) StdoutLine: {'line': b"removing '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[8.434400] (bumperbot_py_examples) StdoutLine: {'line': b'Copying ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info\n'}
+[8.446138] (bumperbot_py_examples) StdoutLine: {'line': b'running install_scripts\n'}
+[8.526316] (-) TimerEvent: {}
+[8.548529] (bumperbot_py_examples) StdoutLine: {'line': b'Installing simple_publisher script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples\n'}
+[8.550640] (bumperbot_py_examples) StdoutLine: {'line': b'Installing simple_subscriber = bumperbot_py_examples.simple_subscriber:mainsimple_parameter script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples\n'}
+[8.553316] (bumperbot_py_examples) StdoutLine: {'line': b"writing list of installed files to '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log'\n"}
+[8.626733] (-) TimerEvent: {}
+[8.730530] (-) TimerEvent: {}
+[8.743758] (bumperbot_py_examples) CommandEnded: {'returncode': 0}
+[8.789658] (bumperbot_py_examples) JobEnded: {'identifier': 'bumperbot_py_examples', 'rc': 0}
+[8.796552] (-) EventReactorShutdown: {}

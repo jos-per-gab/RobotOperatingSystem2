@@ -1,0 +1,26 @@
+[3.389s] Invoking command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
+[4.681s] running egg_info
+[4.684s] writing ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/PKG-INFO
+[4.715s] writing dependency_links to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/dependency_links.txt
+[4.716s] writing entry points to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/entry_points.txt
+[4.717s] writing requirements to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/requires.txt
+[4.718s] writing top-level names to ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/top_level.txt
+[4.725s] reading manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[4.730s] writing manifest file '../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info/SOURCES.txt'
+[4.732s] running build
+[4.733s] running build_py
+[4.737s] copying bumperbot_py_examples/simple_parameter.py -> /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples
+[4.737s] running install
+[4.738s] running install_lib
+[4.741s] copying /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build/lib/bumperbot_py_examples/simple_parameter.py -> /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples
+[4.744s] byte-compiling /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples/simple_parameter.py to simple_parameter.cpython-310.pyc
+[4.746s] running install_data
+[4.747s] copying package.xml -> /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/share/bumperbot_py_examples
+[4.748s] running install_egg_info
+[4.756s] removing '/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info' (and everything under it)
+[4.758s] Copying ../../build/bumperbot_py_examples/bumperbot_py_examples.egg-info to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages/bumperbot_py_examples-0.0.0-py3.10.egg-info
+[4.766s] running install_scripts
+[4.853s] Installing simple_publisher script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[4.854s] Installing simple_subscriber = bumperbot_py_examples.simple_subscriber:mainsimple_parameter script to /home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/bumperbot_py_examples
+[4.856s] writing list of installed files to '/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log'
+[4.994s] Invoked command in '/home/josper/ROS2/bumpberbot_ws/src/bumperbot_py_examples' returned '0': PYTHONPATH=/home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josper/ROS2/bumpberbot_ws/install/bumperbot_py_examples/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bumperbot_py_examples build --build-base /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/build install --record /home/josper/ROS2/bumpberbot_ws/build/bumperbot_py_examples/install.log --single-version-externally-managed install_data
